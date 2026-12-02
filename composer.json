@@ -1,0 +1,11 @@
+{
+  "name": "rowanweb/agent-catalog",
+  "description": "Explicit public WordPress catalogue projection and a narrow MCP endpoint",
+  "type": "wordpress-plugin",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "php": ">=8.0",
+    "freemius/wordpress-sdk": "2.13.5"
+  },
+  "config": { "autoloader-suffix": "RwacAgentCatalog" }
+}

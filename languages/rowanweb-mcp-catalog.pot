@@ -1,0 +1,661 @@
+# Copyright (C) 2026 RowanWeb
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: RowanWeb Agent Catalog 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/rowanweb-agent-catalog\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-27T12:44:06+03:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: rowanweb-agent-catalog\n"
+
+#. Plugin Name of the plugin
+#: rowanweb-agent-catalog.php
+msgid "RowanWeb Agent Catalog"
+msgstr ""
+
+#. Description of the plugin
+#: rowanweb-agent-catalog.php
+msgid "Publish explicitly approved catalogue fields through MCP, with interactive cards and controlled sample requests."
+msgstr ""
+
+#. Author of the plugin
+#: rowanweb-agent-catalog.php
+msgid "RowanWeb"
+msgstr ""
+
+#. Author URI of the plugin
+#: rowanweb-agent-catalog.php
+msgid "https://rowan-web.ru/en/"
+msgstr ""
+
+#: includes/class-admin.php:25
+msgid "Agent Catalog"
+msgstr ""
+
+#: includes/class-admin.php:41
+#: includes/class-admin.php:349
+msgid "Add catalogue"
+msgstr ""
+
+#: includes/class-admin.php:41
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:41
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin.php:42
+msgid "Remove this catalogue?"
+msgstr ""
+
+#: includes/class-admin.php:42
+msgid "The configuration will be removed when you save. Site posts and files are kept."
+msgstr ""
+
+#: includes/class-admin.php:43
+msgid "Catalogue name"
+msgstr ""
+
+#: includes/class-admin.php:43
+msgid "Catalogue ID"
+msgstr ""
+
+#: includes/class-admin.php:43
+msgid "Post type"
+msgstr ""
+
+#: includes/class-admin.php:44
+msgid "Enable this catalogue"
+msgstr ""
+
+#: includes/class-admin.php:44
+msgid "I reviewed these records and fields: they are available to guests without membership restrictions."
+msgstr ""
+
+#: includes/class-admin.php:45
+msgid "Approved post IDs, separated by commas"
+msgstr ""
+
+#: includes/class-admin.php:45
+msgid "Include all public records of this type, including future additions"
+msgstr ""
+
+#: includes/class-admin.php:46
+msgid "Public card fields"
+msgstr ""
+
+#: includes/class-admin.php:46
+msgid "Add field"
+msgstr ""
+
+#: includes/class-admin.php:46
+msgid "Field ID"
+msgstr ""
+
+#: includes/class-admin.php:47
+msgid "Label"
+msgstr ""
+
+#: includes/class-admin.php:47
+msgid "Meta key / ACF field name"
+msgstr ""
+
+#: includes/class-admin.php:47
+msgid "Field type"
+msgstr ""
+
+#: includes/class-admin.php:48
+msgid "Scalar meta value"
+msgstr ""
+
+#: includes/class-admin.php:48
+#: includes/class-admin.php:90
+msgid "ACF table row"
+msgstr ""
+
+#: includes/class-admin.php:48
+msgid "Entire ACF table"
+msgstr ""
+
+#: includes/class-admin.php:48
+msgid "ACF repeater row by label"
+msgstr ""
+
+#: includes/class-admin.php:48
+msgid "ACF repeater table by label"
+msgstr ""
+
+#: includes/class-admin.php:48
+msgid "ACF flexible content field"
+msgstr ""
+
+#: includes/class-admin.php:49
+msgid "Source row label"
+msgstr ""
+
+#: includes/class-admin.php:49
+msgid "Label subfield name"
+msgstr ""
+
+#: includes/class-admin.php:49
+msgid "Value subfield name"
+msgstr ""
+
+#: includes/class-admin.php:50
+msgid "Summary meta key (empty uses the post excerpt)"
+msgstr ""
+
+#: includes/class-admin.php:50
+msgid "Approved summaries for selected records (optional)"
+msgstr ""
+
+#: includes/class-admin.php:51
+msgid "Card action"
+msgstr ""
+
+#: includes/class-admin.php:51
+msgid "Open public page"
+msgstr ""
+
+#: includes/class-admin.php:51
+msgid "Request a sample by email"
+msgstr ""
+
+#: includes/class-admin.php:52
+msgid "Enable sample requests for this catalogue"
+msgstr ""
+
+#: includes/class-admin.php:52
+msgid "Recipient email"
+msgstr ""
+
+#: includes/class-admin.php:53
+msgid "Email subject (optional, supports {item} and {catalogue})"
+msgstr ""
+
+#: includes/class-admin.php:54
+msgid "Private sample URL meta key"
+msgstr ""
+
+#: includes/class-admin.php:54
+msgid "Additional allowed sample origins (HTTPS, one per line)"
+msgstr ""
+
+#: includes/class-admin.php:55
+msgid "Privacy policy URL (HTTPS)"
+msgstr ""
+
+#: includes/class-admin.php:55
+msgid "Consent statement shown before sending"
+msgstr ""
+
+#: includes/class-admin.php:56
+msgid "No catalogues configured. Click \"Add catalogue\" to get started."
+msgstr ""
+
+#: includes/class-admin.php:57
+msgid "Saving and checking configuration…"
+msgstr ""
+
+#: includes/class-admin.php:57
+#: includes/class-admin.php:130
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:58
+msgid "The operation failed. Check the connection and try again."
+msgstr ""
+
+#: includes/class-admin.php:58
+msgid "Use a unique lowercase ID, a meta key, a label and required mapping fields."
+msgstr ""
+
+#: includes/class-admin.php:59
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/class-admin.php:59
+msgid "Preview saved catalogue"
+msgstr ""
+
+#: includes/class-admin.php:59
+msgid "Reading approved public fields…"
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "No matching public items. Check approved IDs, status and summary."
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "Save a catalogue to preview it."
+msgstr ""
+
+#: includes/class-admin.php:60
+msgid "Load next page"
+msgstr ""
+
+#: includes/class-admin.php:61
+#: includes/class-admin.php:345
+msgid "Local environment: real email delivery is blocked."
+msgstr ""
+
+#: includes/class-admin.php:62
+msgid "Inspect post fields"
+msgstr ""
+
+#: includes/class-admin.php:62
+msgid "Post ID to inspect"
+msgstr ""
+
+#: includes/class-admin.php:63
+msgid "Scan fields"
+msgstr ""
+
+#: includes/class-admin.php:63
+msgid "Scanning post metadata…"
+msgstr ""
+
+#: includes/class-admin.php:64
+msgid "Published and accessible to guests (if no membership restriction)."
+msgstr ""
+
+#: includes/class-admin.php:65
+msgid "Not published: will not appear in MCP."
+msgstr ""
+
+#: includes/class-admin.php:66
+msgid "Password-protected: will not appear in MCP."
+msgstr ""
+
+#: includes/class-admin.php:67
+msgid "Excerpt is empty: set a summary meta key or per-ID summary."
+msgstr ""
+
+#: includes/class-admin.php:68
+msgid "No supported fields found for this post."
+msgstr ""
+
+#: includes/class-admin.php:69
+msgid "+ To card"
+msgstr ""
+
+#: includes/class-admin.php:69
+msgid "As summary"
+msgstr ""
+
+#: includes/class-admin.php:70
+msgid "As sample URL"
+msgstr ""
+
+#: includes/class-admin.php:70
+msgid "HTTPS URL candidate"
+msgstr ""
+
+#: includes/class-admin.php:71
+msgid "Sample URL ready"
+msgstr ""
+
+#: includes/class-admin.php:71
+msgid "Sample URL origin not allowed"
+msgstr ""
+
+#: includes/class-admin.php:72
+msgid "Sample URL not found"
+msgstr ""
+
+#: includes/class-admin.php:72
+msgid "Sample requests disabled"
+msgstr ""
+
+#: includes/class-admin.php:73
+#: includes/class-admin.php:344
+msgid "Copy URL"
+msgstr ""
+
+#: includes/class-admin.php:73
+msgid "Copied"
+msgstr ""
+
+#: includes/class-admin.php:74
+msgid "Lowercase Latin slug used by MCP tools (for example, datasets or products)."
+msgstr ""
+
+#: includes/class-admin.php:75
+msgid "Leave empty if \"Include all public records\" is checked."
+msgstr ""
+
+#: includes/class-admin.php:76
+msgid "Used when the post excerpt is empty and no per-ID override is set."
+msgstr ""
+
+#: includes/class-admin.php:77
+msgid "Tip: use \"Scan fields\" below to auto-fill keys and repeater subfields."
+msgstr ""
+
+#: includes/class-admin.php:78
+msgid "The site domain is allowed automatically. Add external CDN/storage origins only if needed."
+msgstr ""
+
+#: includes/class-admin.php:79
+msgid "Public HTTPS address (not a local/DDEV site)"
+msgstr ""
+
+#: includes/class-admin.php:80
+msgid "Public MCP endpoint enabled and saved"
+msgstr ""
+
+#: includes/class-admin.php:81
+msgid "At least one enabled and reviewed catalogue"
+msgstr ""
+
+#: includes/class-admin.php:82
+msgid "Email delivery ready for sample requests"
+msgstr ""
+
+#: includes/class-admin.php:83
+msgid "Email delivery not required (page link only)"
+msgstr ""
+
+#: includes/class-admin.php:84
+msgid "Which posts to publish"
+msgstr ""
+
+#: includes/class-admin.php:85
+msgid "Only selected post IDs"
+msgstr ""
+
+#: includes/class-admin.php:86
+msgid "All published posts of this type (template mode)"
+msgstr ""
+
+#: includes/class-admin.php:87
+msgid "Summary source"
+msgstr ""
+
+#: includes/class-admin.php:88
+msgid "Post excerpt (standard)"
+msgstr ""
+
+#: includes/class-admin.php:89
+msgid "Scalar meta field"
+msgstr ""
+
+#: includes/class-admin.php:91
+msgid "Summary row label"
+msgstr ""
+
+#: includes/class-admin.php:92
+msgid "1. Pick fields from a sample post"
+msgstr ""
+
+#: includes/class-admin.php:93
+msgid "2. Card template fields"
+msgstr ""
+
+#: includes/class-admin.php:94
+msgid "✓ In card"
+msgstr ""
+
+#: includes/class-admin.php:95
+msgid "+ Entire table"
+msgstr ""
+
+#: includes/class-admin.php:96
+msgid "✓ Summary"
+msgstr ""
+
+#: includes/class-admin.php:97
+msgid "✓ Sample"
+msgstr ""
+
+#: includes/class-admin.php:98
+msgid "Sample URL candidates (HTTPS)"
+msgstr ""
+
+#: includes/class-admin.php:99
+msgid "Simple fields"
+msgstr ""
+
+#: includes/class-admin.php:100
+msgid "Table"
+msgstr ""
+
+#: includes/class-admin.php:101
+msgid "Repeater"
+msgstr ""
+
+#: includes/class-admin.php:102
+msgid "Repeater tables"
+msgstr ""
+
+#: includes/class-admin.php:110
+msgid "Access denied."
+msgstr ""
+
+#: includes/class-admin.php:120
+msgid "Configuration is too large."
+msgstr ""
+
+#: includes/class-admin.php:122
+msgid "Invalid configuration."
+msgstr ""
+
+#: includes/class-admin.php:125
+msgid "An enabled catalogue needs a public post type, approved records and a visibility review."
+msgstr ""
+
+#: includes/class-admin.php:126
+msgid "Requests need a recipient, private sample field, privacy policy and consent statement."
+msgstr ""
+
+#: includes/class-admin.php:129
+msgid "Settings could not be saved. Please try again."
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "Select a public post type and a valid post ID."
+msgstr ""
+
+#: includes/class-admin.php:190
+msgid "Post not found in the selected post type."
+msgstr ""
+
+#: includes/class-admin.php:332
+msgid "Local MVP"
+msgstr ""
+
+#: includes/class-admin.php:333
+msgid "Let visitors find approved catalogue items and request a sample from an AI assistant."
+msgstr ""
+
+#: includes/class-admin.php:334
+msgid "Plugin sections"
+msgstr ""
+
+#: includes/class-admin.php:335
+msgid "Connection"
+msgstr ""
+
+#: includes/class-admin.php:336
+msgid "Catalogues"
+msgstr ""
+
+#: includes/class-admin.php:337
+msgid "Preview"
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Publish only what you approve"
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Start with a small catalogue. Review public fields, preview the results, then enable the connection."
+msgstr ""
+
+#: includes/class-admin.php:342
+msgid "Readiness checklist"
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "MCP connection"
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "No account credentials are shared with the assistant. Only this plugin’s public catalogue tools are available."
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "Enable public MCP endpoint"
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "Connection URL"
+msgstr ""
+
+#: includes/class-admin.php:344
+msgid "An external AI client needs a reachable HTTPS address. Local DDEV addresses are for local testing."
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "Email requests"
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "The recipient and sample field are set per catalogue. Name, email and privacy consent are required. Company and message are optional."
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "Allow real email delivery and sample release"
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "A successful send means the mail system accepted the message; inbox arrival is not guaranteed."
+msgstr ""
+
+#: includes/class-admin.php:347
+msgid "Allowed browser origins"
+msgstr ""
+
+#: includes/class-admin.php:347
+msgid "The site origin is already allowed. Add exact HTTPS origins only if your client needs them. Server connections without Origin are supported."
+msgstr ""
+
+#: includes/class-admin.php:347
+msgid "Additional origins, one per line"
+msgstr ""
+
+#: includes/class-admin.php:349
+msgid "Each catalogue has its own records, public fields and email action."
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Try the saved catalogue"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Preview checks the same anonymous visibility and field rules as MCP. It does not send email or expose sample URLs."
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Catalogue"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Search words"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "Search catalogue"
+msgstr ""
+
+#: includes/class-admin.php:351
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-catalog-reader.php:410
+msgid "Request a sample"
+msgstr ""
+
+#: includes/class-catalog-reader.php:411
+msgid "View on website"
+msgstr ""
+
+#: includes/class-catalog-reader.php:549
+msgid "Invalid catalogue request."
+msgstr ""
+
+#: includes/class-catalog-reader.php:550
+msgid "Catalogue unavailable."
+msgstr ""
+
+#: includes/class-catalog-reader.php:551
+msgid "Item unavailable."
+msgstr ""
+
+#: includes/class-catalog-reader.php:552
+msgid "Search cursor unavailable. Start a new search."
+msgstr ""
+
+#: includes/class-catalog-reader.php:553
+msgid "Catalogue temporarily unavailable."
+msgstr ""
+
+#: includes/class-delivery.php:35
+#: includes/class-delivery.php:38
+msgid "Catalogue sample request"
+msgstr ""
+
+#: includes/class-mcp-server.php:35
+msgid "Endpoint unavailable."
+msgstr ""
+
+#: includes/class-mcp-server.php:42
+msgid "Request not permitted."
+msgstr ""
+
+#: includes/class-plugin.php:50
+msgid "Activate Agent Catalog on individual sites. Network activation is not supported."
+msgstr ""
+
+#: includes/class-plugin.php:51
+msgid "Could not create the request safety table."
+msgstr ""
+
+#: includes/class-requests.php:143
+msgid "Your request was accepted by the delivery adapter. You can open the sample."
+msgstr ""
+
+#: includes/class-support.php:61
+msgid "Check the request fields and try again."
+msgstr ""
+
+#: includes/class-support.php:62
+msgid "Requests are currently unavailable."
+msgstr ""
+
+#: includes/class-support.php:63
+msgid "This request form has expired. Open a new form."
+msgstr ""
+
+#: includes/class-support.php:64
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/class-support.php:65
+msgid "The request was not accepted. No sample link was released."
+msgstr ""
+
+#: includes/class-support.php:66
+msgid "This request is being processed. Do not submit another request."
+msgstr ""
+
+#: includes/class-support.php:67
+msgid "The service is temporarily unavailable."
+msgstr ""
